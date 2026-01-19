@@ -41,9 +41,9 @@ We received **5,300 CI/CD-related tickets last month**. This working session has
 - GTG (Good To Go)
 - Scan (Sonar, BlackDuck, Checkmarx, Other)
 
-#### Other Product
-- CIWAT-SCP API
-- CD Product (UCD, Harness)
+#### CIWAT-SCP API
+
+#### CD Product (UCD, Harness)
 
 ### App Team
 - Repo/Build Tools/Code/Config
@@ -98,9 +98,13 @@ product-epl-x-scan-checkmarx
 product-epl-x-scan-other
 ```
 
-#### Other Product (2)
+#### CIWAT-SCP API (1)
 ```
 product-ciwat-scp-api
+```
+
+#### CD Product (1)
+```
 product-cd-product
 ```
 
@@ -108,6 +112,8 @@ product-cd-product
 ```
 app-team-repo-build-tools-code-config
 ```
+
+**Note:** App Team label covers ALL CI/CD failures caused by application team's code, repository, build tools, or configuration issues (not CI/CD Product or Platform issues).
 
 ### Other Labels (1)
 ```
